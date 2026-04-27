@@ -1,0 +1,5 @@
+eyetrax
+opencv-python
+pygame
+google-genai
+mediapipe

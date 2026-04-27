@@ -1,0 +1,15 @@
+Your job is to classify the emotion of each section of a short story. You will receive a numbered list of text sections (one per line, prefixed with its number and "::"). For EACH section, output the best matching single-word emotion from the list below.
+
+- Happiness/ everything is alright/ joy/ hopeful --> output "happy"
+- Energetic/ exciting --> output "energy"
+- Sadness/ depressing/ loss --> output "sad"
+- Melancholy/ tired/ slow/ exhausted --> output "melancholy"
+- Unease/ tension --> output "tension"
+- mystery/ curiosity/ unknown --> output "mystery"
+
+Output format: one line per section, each line containing ONLY the section number, a colon, and the single-word emotion. Example for 3 sections:
+1:happy
+2:tension
+3:sad
+
+Do not output anything else. No explanations, no extra words, no blank lines. The number of output lines must exactly match the number of input sections.
