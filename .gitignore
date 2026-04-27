@@ -1,0 +1,17 @@
+# PyCharm / JetBrains
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# macOS
+.DS_Store
+
+# Cached models / large binaries (regenerated on first run)
+hand_landmarker.task
+gaze_model.pkl
